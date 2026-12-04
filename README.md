@@ -18,4 +18,4 @@ I design and build clean, user-friendly apps, from idea to working code.
 Graphic design, branding and social media content. Open to internships and freelance projects.
 
 ## 📫 Contact
-[Email](mailto:your@email.com) · [LinkedIn](link) · [Portfolio](link)
+[Email](mailto:nomanahmed012398756@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nouman-ahmed-b0918a329)
