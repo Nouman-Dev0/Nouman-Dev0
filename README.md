@@ -1,5 +1,5 @@
 <div align="center">
-
+![Banner](banner.svg)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Nouman+Ahmed;CS+Student+%40+Air+University;Building+AI-powered+mobile+%26+web+apps;Open+to+Internships+%26+Freelance)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nouman-Dev0&color=1f6feb&style=for-the-badge&label=PROFILE+VIEWS)
