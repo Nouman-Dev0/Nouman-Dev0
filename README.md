@@ -1,8 +1,6 @@
 <div align="center">
 
-![Banner](banner.svg)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&width=700&lines=Building+AI-powered+mobile+%26+web+apps;Flutter+%7C+Dart+%7C+C%2B%2B;Open+to+Internships+%26+Freelance)](https://git.io/typing-svg)
+![Banner](header.svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nouman-Dev0&color=1f6feb&style=for-the-badge&label=PROFILE+VIEWS)
 
@@ -26,7 +24,17 @@ final nouman = Developer(
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=flutter,dart,cpp,js,html,css,firebase,androidstudio,vscode,figma,git,github&theme=dark)
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+<img src="https://img.shields.io/badge/Android_Studio-1A7F4B?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
@@ -52,8 +60,6 @@ final nouman = Developer(
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Nouman-Dev0&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nouman-Dev0&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nouman-Dev0/Nouman-Dev0/output/github-snake-dark.svg" />
