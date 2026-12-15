@@ -11,14 +11,12 @@
 
 ## 👋 About me
 
-```dart
-final nouman = Developer(
-  study: 'BS Computer Science, Air University',
-  builds: ['Mobile apps', 'Web pages'],
-  alsoDoes: ['UI/UX & graphic design', 'Content creation', 'Math & Science tutoring'],
-  openTo: ['Internships', 'Freelance'],
-);
-```
+I am a **BS Computer Science** student at **Air University, Islamabad**. I build mobile apps and web pages, and I enjoy making them clean and easy to use.
+
+- 🎨 UI/UX and graphic design
+- 🎬 Content creation
+- 📚 Math and Science tutoring
+- 🤝 Open to internships and freelance work
 
 ## 🛠️ Tech stack
 
