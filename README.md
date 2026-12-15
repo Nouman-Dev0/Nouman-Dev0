@@ -44,6 +44,17 @@ I am a **BS Computer Science** student at **Air University, Islamabad**. I build
  
 A Flutter marketplace for used phones with an **AI Deal Report** (Firebase + Gemini). Team project: I led the group and handled app setup, authentication, AI analysis and the report.
  
+**How it works**
+ 
+```mermaid
+flowchart LR
+    A[Listing and photos] --> B[Gemini observations]
+    A --> C[Price estimate]
+    B --> D[Verdict rules]
+    C --> D
+    D --> E[AI Deal Report]
+```
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
