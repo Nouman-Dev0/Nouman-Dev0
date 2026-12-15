@@ -13,22 +13,54 @@
 
 ## 👋 About me
 
-CS student at **Air University, Islamabad**. I design and build clean, user-friendly apps, from idea to working code. Besides development, I do graphic design and content creation.
+```dart
+final nouman = Developer(
+  study: 'BS Computer Science, Air University',
+  builds: ['Mobile apps', 'Web pages'],
+  alsoDoes: ['UI/UX & graphic design', 'Content creation', 'Math & Science tutoring'],
+  openTo: ['Internships', 'Freelance'],
+);
+```
 
 ## 🛠️ Tech stack
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=flutter,dart,cpp,js,figma,git,github&theme=dark)
+![Skills](https://skillicons.dev/icons?i=flutter,dart,cpp,js,html,css,firebase,androidstudio,vscode,figma,git,github&theme=dark)
 
 </div>
 
 ## 🚀 Featured projects
 
-| Project | Description |
-|---|---|
-| **[Market-Place-App](https://github.com/Nouman-Dev0/Market-Place-App)** | Marketplace app with customer and seller profiles, product listings, cart, orders and delivery reviews |
-| **[Statistics Calculator](https://github.com/Nouman-Dev0/statistics_caculator)** | C++ tool for mean and standard deviation of grouped and ungrouped data |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">Marketplace App</h3>
+<p align="center">Customer and seller profiles, product listings, cart, orders and delivery reviews.</p>
+<p align="center"><a href="https://github.com/Nouman-Dev0/Market-Place-App"><img src="https://img.shields.io/badge/View_Code-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="View Marketplace App code"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">Statistics Calculator</h3>
+<p align="center">Mean and standard deviation of grouped and ungrouped data, written in C++.</p>
+<p align="center"><a href="https://github.com/Nouman-Dev0/statistics_caculator"><img src="https://img.shields.io/badge/View_Code-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="View Statistics Calculator code"></a></p>
+</td>
+</tr>
+</table>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Nouman-Dev0&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nouman-Dev0&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nouman-Dev0/Nouman-Dev0/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Nouman-Dev0/Nouman-Dev0/output/github-snake.svg" alt="Snake eating contributions" width="100%" />
+</picture>
+
+</div>
 
 ## 📫 Let's connect
 
